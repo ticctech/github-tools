@@ -47,7 +47,7 @@ jobs:
       - name: Setup buf
         uses: bufbuild/buf-action@v1
         with:
-          version: 1.50.0
+          version: 1.76.0
           token: ${{ secrets.BUF_PAT }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           setup_only: true
@@ -131,7 +131,7 @@ jobs:
       - name: Buf lint, breaking, push
         uses: bufbuild/buf-action@v1
         with:
-          version: 1.50.0
+          version: 1.76.0
           token: ${{ secrets.BUF_PAT }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           input: proto
